@@ -17,20 +17,21 @@ const playedGames = [
   {
     id: "re7",
     title: "Resident Evil 7",
-    cover: "./images/re7.jpg",
+    cover: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/418370/library_600x900.jpg",
     tier: "S",
     verdict: "recommended", // recommended(綠) | mixed(灰) | avoid(紅)
     verdictLabel: "推薦",
     playtime: "18 小時",
-    priceValue: "特價買超值（CP值極高）",
-    contentVolume: "主線緊湊＋DLC 份量充足",
+    priceValue: "可以等特價",
+    contentVolume: "一堆DLC",
     pros: [
-      "第一人稱恐怖壓迫感拉滿，貝克一家演出超經典",
-      "流程節奏極佳，幾乎沒有拖戲灌水段落"
+      "RE系列多第三人稱，個人偏愛第一人稱的RE7",
+      "壓迫感超讚，某些場景畫面讓人印象深刻"
+      "難度適中，我這種憨憨也能玩"
     ],
     cons: [
-      "中後期菌獸敵人種類偏單調",
-      "部分劇情演出無法跳過，多周目稍微花時間"
+      "一刷各種繞路迷路",
+      "選錯劇情很幹"
     ],
     tags: ["#恐怖", "#劇情", "#單人"],
     steamUrl: "https://store.steampowered.com/app/418370/"
@@ -38,20 +39,18 @@ const playedGames = [
   {
     id: "tlou1",
     title: "The Last of Us Part I",
-    cover: "./images/tlou1.jpg",
-    tier: "A",
+    cover: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1888930/header.jpg?t=1750959031",
+    tier: "B",
     verdict: "recommended",
     verdictLabel: "推薦",
-    playtime: "22 小時",
-    priceValue: "原價偏高，建議等 5 折以下特價",
-    contentVolume: "主線約 16–20 小時，情感張力飽滿",
+    playtime: "16.4 小時",
+    priceValue: "可以等特價",
+    contentVolume: "主線約16–20小，劇情不錯",
     pros: [
-      "敘事與角色刻劃頂級，實況跟自己玩都很有帶入感",
-      "重製版畫面細節與潛行打擊感大幅提升"
+      "劇情世界觀畫面頂級",
     ],
     cons: [
-      "PC 版剛出時優化有問題，現在雖改善但仍吃硬體",
-      "定價較高，原價入手 CP 值不算高"
+      "操作性２代大於１代",
     ],
     tags: ["#劇情", "#恐怖", "#單人"],
     steamUrl: "https://store.steampowered.com/app/1888930/"
@@ -98,10 +97,10 @@ const playedGames = [
     steamUrl: "https://store.steampowered.com/app/2379780/"
   },
   {
-    id: "mixed-sample",
-    title: "範例電波小品作",
-    cover: "./images/mixed-sample.jpg",
-    tier: "C",
+    id: "qd",
+    title: "Queen's Domain",
+    cover: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1799840/911f8dc2679adb76380a003d2a16de70e59e2734/capsule_616x353.jpg?t=1790774471",
+    tier: "A",
     verdict: "mixed",
     verdictLabel: "一半一半",
     playtime: "9 小時",
@@ -116,7 +115,7 @@ const playedGames = [
       "結局收尾太倉促，留下不少問號"
     ],
     tags: ["#像素", "#小品"],
-    steamUrl: "https://store.steampowered.com/"
+    steamUrl: "https://store.steampowered.com/app/1799840/"
   },
   {
     id: "avoid-sample",
