@@ -69,7 +69,7 @@ const playedGames = [
   {
     id: "far-far-west",
     title: "Far Far West",
-    cover: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3124540/library_600x900.jpg",
+    cover: "https://cdn2.steamgriddb.com/thumb/1ee9375a181aeefa2e25d816a4562371.jpg",
     tier: "",
     verdict: "",
     verdictLabel: "",
@@ -84,7 +84,7 @@ const playedGames = [
   {
     id: "afterlight-the-apartment",
     title: "AFTERLIGHT: The Apartment",
-    cover: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4986740/library_600x900.jpg",
+    cover: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4986740/91f6898be1dca1b2c708c600c382234d14a6b025/header.jpg?t=1787668537",
     tier: "",
     verdict: "",
     verdictLabel: "",
@@ -129,7 +129,7 @@ const playedGames = [
   {
     id: "photomaly",
     title: "Photomaly",
-    cover: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4286120/library_600x900.jpg",
+    cover: "https://cdn2.steamgriddb.com/thumb/3c41bdbaa12276323f718833600e88af.jpg",
     tier: "",
     verdict: "",
     verdictLabel: "",
@@ -159,7 +159,7 @@ const playedGames = [
   {
     id: "happy-wheels",
     title: "Happy Wheels",
-    cover: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4705510/library_600x900.jpg",
+    cover: "https://cdn2.steamgriddb.com/thumb/a9bd9c0b408807b73409246cd272a4d2.jpg",
     tier: "",
     verdict: "",
     verdictLabel: "",
@@ -189,7 +189,7 @@ const playedGames = [
   {
     id: "halloween-the-game",
     title: "Halloween: The Game",
-    cover: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3219630/library_600x900.jpg",
+    cover: "https://cdn2.steamgriddb.com/thumb/95213e36b79f4b3ac1bdb90434fdb600.jpg",
     tier: "",
     verdict: "",
     verdictLabel: "",
@@ -203,8 +203,8 @@ const playedGames = [
   },
   {
     id: "nmrih2",
-    title: "No More Room in Hell",
-    cover: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/224260/library_600x900.jpg",
+    title: "No More Room in Hell II",
+    cover: "https://cdn2.steamgriddb.com/thumb/92b9fe5c8ce2331f5e5a0ffd7f747b69.jpg",
     tier: "",
     verdict: "",
     verdictLabel: "",
@@ -234,7 +234,7 @@ const playedGames = [
   {
     id: "hariti",
     title: "鬼子母 (Hariti)",
-    cover: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4018740/library_600x900.jpg",
+    cover: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4018740/33039aac8f79847143cf85fda094e7263f066de3/header.jpg?t=1786496319",
     tier: "",
     verdict: "",
     verdictLabel: "",
@@ -249,7 +249,7 @@ const playedGames = [
   {
     id: "jsp3",
     title: "日本事故物件監視協会3 (JSP3)",
-    cover: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4611990/library_600x900.jpg",
+    cover: "https://cdn2.steamgriddb.com/thumb/745092f31b956f475986b0cfc903ad80.jpg",
     tier: "",
     verdict: "",
     verdictLabel: "",
@@ -294,7 +294,7 @@ const playedGames = [
   {
     id: "meccha-chameleon",
     title: "MECCHA CHAMELEON",
-    cover: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4704690/library_600x900.jpg",
+    cover: "https://cdn2.steamgriddb.com/thumb/a439e47f2121ca4c6b94d5f21fe7ced5.jpg",
     tier: "",
     verdict: "",
     verdictLabel: "",
@@ -373,7 +373,7 @@ const playedGames = [
   {
     id: "hellmart",
     title: "HELLMART",
-    cover: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3762550/library_600x900.jpg",
+    cover: "https://cdn2.steamgriddb.com/thumb/45a6664492064999848bfd0e1fd8fb76.jpg",
     tier: "",
     verdict: "",
     verdictLabel: "",
