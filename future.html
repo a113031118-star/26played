@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>未來會玩的遊戲｜2026 GAME LOG</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="./index.html" class="brand-logo">2026 GAME LOG</a>
+      <button type="button" class="menu-toggle" aria-label="開啟導覽選單" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="site-nav" aria-label="主導覽列">
+        <a href="./index.html" class="nav-link">首頁</a>
+        <a href="./game.html" class="nav-link">遊戲細項</a>
+        <a href="./tierlist.html" class="nav-link">遊戲排行</a>
+        <a href="./future.html" class="nav-link is-active" aria-current="page">未來會玩</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container page-main">
+    <section class="page-intro">
+      <h1 class="page-title">未來會玩的遊戲清單</h1>
+      <p class="hero-subtitle">預計開坑與待補作品名單，持續更新中。</p>
+    </section>
+
+    <section class="future-section" aria-label="未來會玩的遊戲卡片列表">
+      <div class="future-grid" id="future-grid">
+        <!-- 由 script.js 渲染待玩遊戲清單 -->
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner footer-minimal">
+      <p class="footer-copy">© 2026 GAME LOG ｜ 未來待玩清單</p>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>

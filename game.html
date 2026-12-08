@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>遊戲細項評價｜2026 GAME LOG</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="./index.html" class="brand-logo">2026 GAME LOG</a>
+      <button type="button" class="menu-toggle" aria-label="開啟導覽選單" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="site-nav" aria-label="主導覽列">
+        <a href="./index.html" class="nav-link">首頁</a>
+        <a href="./game.html" class="nav-link is-active" aria-current="page">遊戲細項</a>
+        <a href="./tierlist.html" class="nav-link">遊戲排行</a>
+        <a href="./future.html" class="nav-link">未來會玩</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container page-main">
+    <section class="page-intro">
+      <h1 class="page-title">玩過的遊戲細項</h1>
+      <p class="hero-subtitle">表頭顏色一眼看結論：<span class="legend-dot dot-rec">綠＝推薦</span> <span class="legend-dot dot-mid">灰＝一半一半</span> <span class="legend-dot dot-avoid">紅＝不推薦</span></p>
+    </section>
+
+    <section class="filter-section" aria-label="評測標籤篩選">
+      <div class="tag-filter-bar" id="game-tag-filters">
+        <!-- 由 script.js 自動產生 #標籤按鈕 -->
+      </div>
+    </section>
+
+    <section class="game-review-list" id="game-review-list" aria-label="遊戲詳細評測清單">
+      <!-- 由 script.js 渲染三色表頭評測卡 -->
+    </section>
+  </main>
+
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="返回頂部">▲ TOP</button>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">© 2026 GAME LOG ｜ 2026 年度遊戲評價存檔</p>
+      <div class="footer-links">
+        <a href="https://www.twitch.tv/" class="pixel-btn btn-secondary" target="_blank" rel="noopener noreferrer">Twitch 實況台</a>
+        <a href="https://www.youtube.com/" class="pixel-btn btn-primary" target="_blank" rel="noopener noreferrer">YouTube 頻道</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>

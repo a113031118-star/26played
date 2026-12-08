@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2026 遊戲排行｜2026 GAME LOG</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="./index.html" class="brand-logo">2026 GAME LOG</a>
+      <button type="button" class="menu-toggle" aria-label="開啟導覽選單" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="site-nav" aria-label="主導覽列">
+        <a href="./index.html" class="nav-link">首頁</a>
+        <a href="./game.html" class="nav-link">遊戲細項</a>
+        <a href="./tierlist.html" class="nav-link is-active" aria-current="page">遊戲排行</a>
+        <a href="./future.html" class="nav-link">未來會玩</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container page-main">
+    <section class="page-intro">
+      <h1 class="page-title">2026 遊戲排行 (S–F)</h1>
+      <p class="hero-subtitle">桌機將滑鼠移至左側等級字母（手機請點擊字母）可查看分級定義；點擊海報直達詳細評測。</p>
+    </section>
+
+    <section class="tier-board" id="tier-board" aria-label="S 到 F 遊戲分級排行表">
+      <!-- 由 script.js 渲染 S / A / B / C / D / F 六階 -->
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">© 2026 GAME LOG ｜ 2026 年度遊戲評價存檔</p>
+      <div class="footer-links">
+        <a href="https://www.twitch.tv/" class="pixel-btn btn-secondary" target="_blank" rel="noopener noreferrer">Twitch 實況台</a>
+        <a href="https://www.youtube.com/" class="pixel-btn btn-primary" target="_blank" rel="noopener noreferrer">YouTube 頻道</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
