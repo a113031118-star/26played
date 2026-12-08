@@ -54,7 +54,7 @@ const playedGames = [
   {
     id: "wardogs",
     title: "WARDOGS",
-    cover: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1867240/library_600x900.jpg",
+    cover: "https://cdn2.steamgriddb.com/thumb/e987fe638a25ab4a4b12fc6075db6372.jpg",
     tier: "",
     verdict: "",
     verdictLabel: "",
@@ -406,7 +406,7 @@ const playedGames = [
     cover: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799840/library_600x900.jpg",
     tier: "A",
     verdict: "mixed",
-    verdictLabel: "一半一半",
+    verdictLabel: "普通",
     playtime: "9 小時",
     priceValue: "等特價 150 元內可考慮",
     contentVolume: "約 6–10 小時，偏短篇體驗",
