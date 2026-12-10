@@ -480,6 +480,50 @@ const playedGames = [
     cons: [],
     tags: ["#恐怖", "#獨立遊戲", "#單人"],
     steamUrl: "https://store.steampowered.com/app/3288180/Tales_Beyond_The_Tomb_Pineville_Night_Stalker/"
+  },{
+    id: "texas-chain-saw-massacre",
+    title: "The Texas Chain Saw Massacre",
+    cover: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1433140/library_600x900.jpg",
+    tier: "",
+    verdict: "",
+    verdictLabel: "",
+    playtime: "",
+    priceValue: "",
+    contentVolume: "",
+    pros: [],
+    cons: [],
+    tags: ["#恐怖", "#生存", "#多人"],
+    steamUrl: "https://store.steampowered.com/app/1433140/The_Texas_Chain_Saw_Massacre/"
+  },
+  {
+    id: "worst-class",
+    title: "我帶過最差的一屆",
+    cover: "./images/worst-class.jpg", // 請放入 2:3 海報或替換為 Steam 封面網址
+    tier: "",
+    verdict: "",
+    verdictLabel: "",
+    playtime: "",
+    priceValue: "",
+    contentVolume: "",
+    pros: [],
+    cons: [],
+    tags: [],
+    steamUrl: "https://store.steampowered.com/" // 請補上實際 Steam 商店頁連結
+  },
+  {
+    id: "nuclear-survival",
+    title: "核處逢生",
+    cover: "./images/nuclear-survival.jpg", // 請放入 2:3 海報或替換為 Steam 封面網址
+    tier: "",
+    verdict: "",
+    verdictLabel: "",
+    playtime: "",
+    priceValue: "",
+    contentVolume: "",
+    pros: [],
+    cons: [],
+    tags: [],
+    steamUrl: "https://store.steampowered.com/" // 請補上實際 Steam 商店頁連結
   }
 ];
 
