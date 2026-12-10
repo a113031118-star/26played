@@ -84,11 +84,11 @@ const playedGames = [
     contentVolume: "多",
     pros: ["定期大更新",
       "內容豐富，很多彩蛋和細節",
-      "操作手感好",
+      "操作手感好"
     ],
     cons: ["小肝，但還能接受",
       "在做的事大同小異",
-      "需要最高配置朋友",
+      "需要最高配置朋友"
     ],
     tags: [],
     steamUrl: "https://store.steampowered.com/app/3124540/Far_Far_West/"
@@ -112,18 +112,18 @@ const playedGames = [
     id: "chained-together",
     title: "Chained Together",
     cover: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2567870/library_600x900.jpg",
-    tier: "",
+    tier: "B",
     verdict: "mixed",
     verdictLabel: "普通",
     playtime: "9.2 小時",
     priceValue: "",
     contentVolume: "",
     pros: ["剛玩很有趣很新鮮",
-      "內容多",
+      "內容多"
     ],
     cons: ["需要最高配置朋友",
       "挫折感小重",
-      "一直跑越玩越無聊",
+      "越玩越無聊"
     ],
     tags: [],
     steamUrl: "https://store.steampowered.com/app/2567870/Chained_Together/"
@@ -132,14 +132,17 @@ const playedGames = [
     id: "rhythm-doctor",
     title: "Rhythm Doctor",
     cover: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/774181/library_600x900.jpg",
-    tier: "",
+    tier: "A",
     verdict: "recommended",
     verdictLabel: "推薦",
     playtime: "8.4 小時",
-    priceValue: "",
-    contentVolume: "",
-    pros: [],
-    cons: [],
+    priceValue: "小特價可買",
+    contentVolume: "多且沒壓力",
+    pros: ["沒玩過音遊也能玩",
+      "治好我的電子陽痿",
+      "有趣的玩法好聽的音樂"
+    ],
+    cons: ["剛玩難度小高"],
     tags: [],
     steamUrl: "https://store.steampowered.com/app/774181/Rhythm_Doctor/"
   },
